@@ -9,6 +9,10 @@
 git clone --depth=1 https://github.com/liuqun/linux.git --branch rpi-4.9.y-devel
 ```
 
+```
+cd linux
+```
+
 - 应用默认的内核配置文件bcm2709_defconfig
 ```
 make ARCH=arm bcm2709_defconfig
