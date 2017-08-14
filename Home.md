@@ -1,7 +1,6 @@
 **定制树莓派内核源码, 通过树莓派SPI接口加载并访问TPM2.0设备**
 
-所需硬件: X86主机一台, 树莓派3B开发板一套, 大容量Micro-SD卡一张, USB读卡器一个, 英飞凌TPM2.0评估板一套（图1）
-![图1：英飞凌TPM2.0评估板](https://cloud.githubusercontent.com/assets/19730245/25651091/77a84744-2fe1-11e7-91bd-a2e39678202d.JPG)
+所需硬件: X86主机一台, 树莓派3B开发板一套, 大容量Micro-SD卡一张, USB读卡器一个, [英飞凌TPM2.0评估板一套](https://www.ehitex.de/evaluation-boards/infineon/2564/iridium-9670-tpm2.0-spi)
 
 所需软件: Ubuntu Linux虚拟机, gcc-arm-linux-gnueabihf交叉编译器（`sudo apt-get install gcc-arm-linux-gnueabihf`）, 任意版本树莓派固件（推荐使用[最新版固件](https://www.raspberrypi.org/downloads/raspbian/)）
 
