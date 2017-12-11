@@ -6,7 +6,7 @@
 
 - 下载定制的树莓派内核源码包或下载官方源码包后自己打补丁
 ```
-git clone --depth=1 https://github.com/liuqun/linux.git --branch rpi-4.9.y-devel
+git clone --depth=1 https://github.com/liuqun/linux.git --branch rpi-4.9.y-devel2
 ```
 
 ```
